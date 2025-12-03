@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>🍽️ АИС Ресторан</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <h1>🍽️ Вкусная еда с МКАГ</h1>
+        <p>Студент 2 курс | ИСиП-4-24</p>
+    </div>
+
+    <div class="tabs">
+        <button class="tab active" onclick="showTab('menu')">Меню</button>
+        <button class="tab" onclick="showTab('orders')">Заказы</button>
+        <button class="tab" onclick="showTab('delivery')">Доставка</button>
+        <button class="tab" onclick="showTab('stats')">Статистика</button>
+    </div>
+
+    <div id="menu" class="content active">
+        <h2>📋 Меню</h2>
+        <button class="btn" onclick="addDish()">+ Добавить блюдо</button>
+        <div style="margin: 10px 0; color: #666; font-size: 14px;">
+            <i>Кликните на кнопки под блюдом чтобы изменить</i>
+        </div>
+        <div id="menuItems"></div>
+    </div>
+
+    <div id="orders" class="content">
+        <h2>🛒 Заказы</h2>
+        <button class="btn" onclick="addOrder()">+ Новый заказ</button>
+        <div id="ordersList"></div>
+    </div>
+
+    <div id="delivery" class="content">
+        <h2>🚚 Доставка</h2>
+        <button class="btn" onclick="addDelivery()">+ Добавить доставку</button>
+        <div id="deliveryList"></div>
+    </div>
+
+    <div id="stats" class="content">
+        <h2>📊 Статистика</h2>
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h3>Блюд в меню</h3>
+                <div class="stat-number" id="totalDishes">0</div>
+            </div>
+            <div class="stat-card">
+                <h3>Активных заказов</h3>
+                <div class="stat-number" id="activeOrders">0</div>
+            </div>
+            <div class="stat-card">
+                <h3>Доставок</h3>
+                <div class="stat-number" id="deliveriesCount">0</div>
+            </div>
+            <div class="stat-card">
+                <h3>Выручка</h3>
+                <div class="stat-number" id="revenue">0 ₽</div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Студенческий проект | АИС Ресторан © 2024</p>
+        <button onclick="saveData()" class="btn">💾 Сохранить все</button>
+        <button onclick="loadData()" class="btn">🔄 Загрузить</button>
+        <button onclick="exportJSON()" class="btn">📥 Экспорт</button>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

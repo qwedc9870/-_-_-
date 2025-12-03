@@ -1,0 +1,88 @@
+{
+  "menu": [
+    {
+      "id": 1,
+      "name": "Кисагилия",
+      "desc": "С бобами",
+      "price": 340,
+      "cat": "main"
+    },
+    {
+      "id": 2,
+      "name": "Макароны",
+      "desc": "С морепродуктами",
+      "price": 540,
+      "cat": "main"
+    },
+    {
+      "id": 3,
+      "name": "Бургер",
+      "desc": "Говяжий",
+      "price": 620,
+      "cat": "main"
+    },
+    {
+      "id": 4,
+      "name": "Плов",
+      "desc": "От Нурика",
+      "price": 350,
+      "cat": "main"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1001,
+      "client": "Иванов",
+      "phone": "89123456789",
+      "items": [
+        1,
+        2
+      ],
+      "total": 1000,
+      "status": "preparing",
+      "time": "12:30"
+    },
+    {
+      "id": 1002,
+      "client": "Илюха Монеси",
+      "phone": "79554567897",
+      "items": [
+        5,
+        5
+      ],
+      "total": 420,
+      "status": "ready",
+      "time": "10:46:12"
+    }
+  ],
+  "deliveries": [
+    {
+      "id": 2005,
+      "orderId": 1001,
+      "courier": "Курьер 2005",
+      "status": "waiting",
+      "time": "10:45:37"
+    },
+    {
+      "id": 2006,
+      "orderId": 1001,
+      "courier": "Курьер 2006",
+      "status": "waiting",
+      "time": "10:45:37"
+    },
+    {
+      "id": 2007,
+      "orderId": 1001,
+      "courier": "Курьер 2007",
+      "status": "waiting",
+      "time": "10:45:37"
+    },
+    {
+      "id": 2008,
+      "orderId": 1002,
+      "courier": "Курьер 2008",
+      "status": "waiting",
+      "time": "10:46:12"
+    }
+  ]
+}
